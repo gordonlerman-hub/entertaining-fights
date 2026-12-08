@@ -1,6 +1,51 @@
 {
   "fights": [
     {
+      "id": "188",
+      "fighter1": "Roman Kopylov",
+      "fighter2": "Israel Adesanya",
+      "event": "UFC Fight Night: Adesanya vs. Kopylov",
+      "year": 2026,
+      "sport": "mma",
+      "ending": "Decision (unanimous)",
+      "endingCategory": "decision",
+      "duration": "25:00",
+      "durationMinutes": 25.0,
+      "scheduledRounds": 5,
+      "watchUrl": "https://www.youtube.com/watch?v=9hycTNIlX3s",
+      "watchLabel": "Watch on YouTube"
+    },
+    {
+      "id": "187",
+      "fighter1": "Mairon Santos",
+      "fighter2": "Akbar Abdullaev",
+      "event": "UFC Fight Night: Adesanya vs. Kopylov",
+      "year": 2026,
+      "sport": "mma",
+      "ending": "KO (head kick), round 2",
+      "endingCategory": "ko",
+      "duration": "5:42",
+      "durationMinutes": 5.7,
+      "scheduledRounds": 3,
+      "watchUrl": "https://www.youtube.com/watch?v=2YSGIg1bh8U",
+      "watchLabel": "Watch on YouTube"
+    },
+    {
+      "id": "186",
+      "fighter1": "Ian Machado Garry",
+      "fighter2": "Yaroslav Amosov",
+      "event": "UFC Fight Night: Adesanya vs. Kopylov",
+      "year": 2026,
+      "sport": "mma",
+      "ending": "TKO (front kick to the body and punches), round 4",
+      "endingCategory": "ko",
+      "duration": "18:48",
+      "durationMinutes": 18.8,
+      "scheduledRounds": 5,
+      "watchUrl": "https://www.youtube.com/watch?v=FJ7lYknWOb4",
+      "watchLabel": "Watch on YouTube"
+    },
+    {
       "id": "185",
       "fighter1": "Elijah Smith",
       "fighter2": "Davey Grant",
@@ -2666,7 +2711,7 @@
     }
   ],
   "meta": {
-    "count": 178,
+    "count": 181,
     "note": "Winner intentionally omitted. Duration is in-ring elapsed time only (no corner breaks). Verified against Wikipedia and official fight records where possible."
   }
 }
