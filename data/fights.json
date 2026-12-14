@@ -4,7 +4,7 @@
       "id": "084",
       "fighter1": "Gokhan Saki",
       "fighter2": "Daniel Ghita",
-      "event": "Glory 15",
+      "event": "Glory 6",
       "year": 2013,
       "sport": "kickboxing",
       "ending": "KO, round 2",
@@ -142,7 +142,7 @@
       "event": "UFC Fight Night 33",
       "year": 2013,
       "sport": "mma",
-      "ending": "Draw (majority) (48\u201347, 47\u201347, 47\u201347)",
+      "ending": "Draw (majority) (48–47, 47–47, 47–47)",
       "endingCategory": "draw",
       "duration": "25:00",
       "durationMinutes": 25.0,
@@ -191,7 +191,9 @@
       "endingCategory": "ko",
       "duration": "2:58",
       "durationMinutes": 3.0,
-      "scheduledRounds": 3
+      "scheduledRounds": 3,
+      "watchUrl": "https://www.youtube.com/watch?v=MuDWOt9hQJM",
+      "watchLabel": "Watch on YouTube"
     },
     {
       "fighter1": "Tyson Fury",
@@ -226,7 +228,7 @@
     {
       "id": "089",
       "fighter1": "Dan Henderson",
-      "fighter2": "Maur\u00edcio Rua",
+      "fighter2": "Maurício Rua",
       "event": "UFC 139",
       "year": 2011,
       "sport": "mma",
@@ -275,12 +277,12 @@
       "event": "UFC 125",
       "year": 2011,
       "sport": "mma",
-      "ending": "Draw (split) (46\u201348, 48\u201346, 47\u201347)",
+      "ending": "Draw (split) (46–48, 48–46, 47–47)",
       "endingCategory": "draw",
       "duration": "25:00",
       "durationMinutes": 25.0,
       "scheduledRounds": 5,
-      "watchUrl": "https://www.youtube.com/watch?v=9jpBlAiA3BM",
+      "watchUrl": "https://www.youtube.com/watch?v=mP4wigPrLl4",
       "watchLabel": "Watch on YouTube"
     },
     {
@@ -339,7 +341,7 @@
       "duration": "18:48",
       "durationMinutes": 18.8,
       "scheduledRounds": 5,
-      "watchUrl": "https://www.youtube.com/watch?v=eEE_b0CDTFo",
+      "watchUrl": "https://www.youtube.com/watch?v=eLUvPFlXvFw",
       "watchLabel": "Watch on YouTube",
       "id": "074"
     },
@@ -430,7 +432,7 @@
       "duration": "20:00",
       "durationMinutes": 20.0,
       "scheduledRounds": 5,
-      "watchUrl": "https://www.youtube.com/watch?v=AgoyvEWTRfA",
+      "watchUrl": "https://www.youtube.com/watch?v=TEQ4jqgRVr0",
       "watchLabel": "Watch on YouTube"
     },
     {
@@ -495,8 +497,8 @@
     },
     {
       "id": "095",
-      "fighter1": "Israel V\u00e1zquez",
-      "fighter2": "Rafael M\u00e1rquez",
+      "fighter1": "Israel Vázquez",
+      "fighter2": "Rafael Márquez",
       "event": "Super Bantamweight Trilogy",
       "year": 2008,
       "sport": "boxing",
@@ -532,7 +534,7 @@
       "duration": "0:16",
       "durationMinutes": 0.3,
       "scheduledRounds": 3,
-      "watchUrl": "https://www.youtube.com/watch?v=AfTsPnieFqQ",
+      "watchUrl": "https://www.youtube.com/watch?v=PF3FHT7E4X4",
       "watchLabel": "Watch on YouTube",
       "id": "015"
     },
@@ -583,8 +585,8 @@
     },
     {
       "id": "097",
-      "fighter1": "Rafael M\u00e1rquez",
-      "fighter2": "Israel V\u00e1zquez",
+      "fighter1": "Rafael Márquez",
+      "fighter2": "Israel Vázquez",
       "event": "Super Bantamweight",
       "year": 2007,
       "sport": "boxing",
@@ -608,11 +610,11 @@
       "duration": "9:09",
       "durationMinutes": 9.2,
       "scheduledRounds": 5,
-      "watchUrl": "https://www.youtube.com/watch?v=xdjvl9DuTn0",
+      "watchUrl": "https://www.youtube.com/watch?v=eqFaxK2Sl5A",
       "watchLabel": "Watch on YouTube"
     },
     {
-      "fighter1": "Ji\u0159\u00ed Proch\u00e1zka",
+      "fighter1": "Jiří Procházka",
       "fighter2": "Khalil Rountree Jr.",
       "event": "UFC 320",
       "year": 2025,
@@ -628,7 +630,7 @@
     },
     {
       "id": "098",
-      "fighter1": "Maur\u00edcio Rua",
+      "fighter1": "Maurício Rua",
       "fighter2": "Alistair Overeem",
       "event": "Pride 33: The Second Coming",
       "year": 2007,
@@ -667,14 +669,14 @@
       "duration": "3:34",
       "durationMinutes": 3.6,
       "scheduledRounds": 5,
-      "watchUrl": "https://www.youtube.com/watch?v=yDRQ5MtX5y8",
+      "watchUrl": "https://www.youtube.com/watch?v=6sqZKYwYz-I",
       "watchLabel": "Watch on YouTube",
       "id": "020"
     },
     {
       "id": "099",
       "fighter1": "Diego Corrales",
-      "fighter2": "Jos\u00e9 Luis Castillo",
+      "fighter2": "José Luis Castillo",
       "event": "WBC Lightweight Title",
       "year": 2005,
       "sport": "boxing",
@@ -688,7 +690,7 @@
     },
     {
       "id": "082",
-      "fighter1": "Jos\u00e9 Aldo",
+      "fighter1": "José Aldo",
       "fighter2": "Conor McGregor",
       "event": "UFC 194",
       "year": 2015,
@@ -712,13 +714,13 @@
       "duration": "14:42",
       "durationMinutes": 14.7,
       "scheduledRounds": 5,
-      "watchUrl": "https://www.youtube.com/watch?v=P17KSHWuCrQ",
+      "watchUrl": "https://www.youtube.com/watch?v=5U0-Hq14XFI",
       "watchLabel": "Watch on YouTube",
       "id": "021"
     },
     {
       "id": "100",
-      "fighter1": "F\u00e9lix Trinidad",
+      "fighter1": "Félix Trinidad",
       "fighter2": "Ricardo Mayorga",
       "event": "WBA Welterweight Title",
       "year": 2005,
@@ -823,7 +825,7 @@
     },
     {
       "id": "135",
-      "fighter1": "C\u00e9dric Doumb\u00e9",
+      "fighter1": "Cédric Doumbé",
       "fighter2": "Nieky Holzken",
       "event": "Glory 36 Collision",
       "year": 2016,
@@ -847,8 +849,6 @@
       "duration": "15:00",
       "durationMinutes": 15.0,
       "scheduledRounds": 5,
-      "watchUrl": "https://www.youtube.com/watch?v=dBB0mXNpWD4",
-      "watchLabel": "Watch on YouTube",
       "id": "026"
     },
     {
@@ -883,7 +883,7 @@
     },
     {
       "fighter1": "Alex Pereira",
-      "fighter2": "Ji\u0159\u00ed Proch\u00e1zka",
+      "fighter2": "Jiří Procházka",
       "event": "UFC 303",
       "year": 2024,
       "sport": "mma",
@@ -1207,7 +1207,9 @@
       "duration": "25:00",
       "durationMinutes": 25.0,
       "scheduledRounds": 5,
-      "id": "037"
+      "id": "037",
+      "watchUrl": "https://www.youtube.com/watch?v=KlOUULjeU6M",
+      "watchLabel": "Watch on YouTube"
     },
     {
       "id": "114",
@@ -1271,7 +1273,7 @@
     },
     {
       "id": "116",
-      "fighter1": "Julio C\u00e9sar Ch\u00e1vez",
+      "fighter1": "Julio César Chávez",
       "fighter2": "Meldrick Taylor",
       "event": "WBC Light Welterweight Unification",
       "year": 1990,
@@ -1295,7 +1297,7 @@
       "duration": "29:18",
       "durationMinutes": 29.3,
       "scheduledRounds": 12,
-      "watchUrl": "https://www.youtube.com/watch?v=7p2S4XmQQnk",
+      "watchUrl": "https://www.youtube.com/watch?v=e3W0DMczmZc",
       "watchLabel": "Watch on YouTube",
       "id": "040"
     },
@@ -1422,7 +1424,7 @@
     {
       "id": "121",
       "fighter1": "Sugar Ray Leonard",
-      "fighter2": "Roberto Dur\u00e1n",
+      "fighter2": "Roberto Durán",
       "event": "WBC Welterweight Rematch",
       "year": 1980,
       "sport": "boxing",
@@ -1431,7 +1433,7 @@
       "duration": "23:42",
       "durationMinutes": 23.7,
       "scheduledRounds": 15,
-      "watchUrl": "https://www.youtube.com/watch?v=pxldDxFT8Hc",
+      "watchUrl": "https://www.youtube.com/watch?v=fSvvQWpcdaU",
       "watchLabel": "Watch on YouTube"
     },
     {
@@ -1465,7 +1467,7 @@
       "watchLabel": "Watch on YouTube"
     },
     {
-      "fighter1": "Ji\u0159\u00ed Proch\u00e1zka",
+      "fighter1": "Jiří Procházka",
       "fighter2": "Alex Pereira",
       "event": "UFC 295",
       "year": 2023,
@@ -1491,7 +1493,7 @@
       "duration": "24:00",
       "durationMinutes": 24.0,
       "scheduledRounds": 15,
-      "watchUrl": "https://www.youtube.com/watch?v=Akfd0IaDto8",
+      "watchUrl": "https://www.youtube.com/watch?v=EAXTvi2W6JA",
       "watchLabel": "Watch on YouTube"
     },
     {
@@ -1705,7 +1707,7 @@
       "watchLabel": "Watch on YouTube"
     },
     {
-      "fighter1": "Canelo \u00c1lvarez",
+      "fighter1": "Canelo Álvarez",
       "fighter2": "Caleb Plant",
       "event": "Undisputed Super Middleweight",
       "year": 2021,
@@ -1720,7 +1722,7 @@
       "id": "056"
     },
     {
-      "fighter1": "Te\u00f3fimo L\u00f3pez",
+      "fighter1": "Teófimo López",
       "fighter2": "George Kambosos Jr.",
       "event": "Undisputed Lightweight",
       "year": 2021,
@@ -1842,7 +1844,7 @@
     {
       "id": "065",
       "fighter1": "Zhang Weili",
-      "fighter2": "Joanna J\u0119drzejczyk",
+      "fighter2": "Joanna Jędrzejczyk",
       "event": "UFC 248",
       "year": 2020,
       "sport": "mma",
