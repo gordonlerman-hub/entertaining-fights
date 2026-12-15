@@ -1,6 +1,66 @@
 {
   "fights": [
     {
+      "id": "192",
+      "fighter1": "Erislandy Lara",
+      "fighter2": "Tim Tszyu",
+      "event": "WBA Middleweight Title",
+      "year": 2026,
+      "sport": "boxing",
+      "ending": "KO (left hand), round 10",
+      "endingCategory": "ko",
+      "duration": "29:48",
+      "durationMinutes": 29.8,
+      "scheduledRounds": 12,
+      "watchUrl": "https://www.youtube.com/watch?v=IosgH40pwqA",
+      "watchLabel": "Watch on YouTube"
+    },
+    {
+      "id": "191",
+      "fighter1": "Martin Bakole",
+      "fighter2": "Deontay Wilder",
+      "event": "Fury vs. Joshua",
+      "year": 2026,
+      "sport": "boxing",
+      "ending": "KO (uppercut), round 3",
+      "endingCategory": "ko",
+      "duration": "7:30",
+      "durationMinutes": 7.5,
+      "scheduledRounds": 12,
+      "watchUrl": "https://www.youtube.com/watch?v=d_JIPhIXIi0",
+      "watchLabel": "Watch on YouTube"
+    },
+    {
+      "id": "190",
+      "fighter1": "Alex Pereira",
+      "fighter2": "Sergei Pavlovich",
+      "event": "UFC 335",
+      "year": 2026,
+      "sport": "mma",
+      "ending": "KO (punches), round 2",
+      "endingCategory": "ko",
+      "duration": "7:28",
+      "durationMinutes": 7.5,
+      "scheduledRounds": 5,
+      "watchUrl": "https://www.youtube.com/watch?v=se0O4txrJ2I",
+      "watchLabel": "Watch on YouTube"
+    },
+    {
+      "id": "189",
+      "fighter1": "Diego Lopes",
+      "fighter2": "Charles Oliveira",
+      "event": "UFC 335",
+      "year": 2026,
+      "sport": "mma",
+      "ending": "KO (punches), round 1",
+      "endingCategory": "ko",
+      "duration": "0:58",
+      "durationMinutes": 1.0,
+      "scheduledRounds": 5,
+      "watchUrl": "https://www.youtube.com/watch?v=wUSUWHF3upM",
+      "watchLabel": "Watch on YouTube"
+    },
+    {
       "id": "188",
       "fighter1": "Roman Kopylov",
       "fighter2": "Israel Adesanya",
@@ -2711,7 +2771,7 @@
     }
   ],
   "meta": {
-    "count": 181,
+    "count": 185,
     "note": "Winner intentionally omitted. Duration is in-ring elapsed time only (no corner breaks). Verified against Wikipedia and official fight records where possible."
   }
 }
