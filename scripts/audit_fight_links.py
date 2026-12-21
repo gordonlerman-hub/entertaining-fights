@@ -21,12 +21,12 @@ USER_AGENT = "EntertainingFightsLinkAudit/1.0"
 REQUEST_DELAY_SEC = 0.35
 
 BAD = re.compile(
-    r"(?i)(ea sports|video game|gameplay|ufc \d+ game|ps[45]|xbox|nintendo|"
+    r"(?i)(ea sports|alter egos|video game|gameplay|ufc \d+ game|ps[45]|xbox|nintendo|"
     r"simulation|virtual|esports|undisputed 3|ufc 4)"
 )
 CLIP = re.compile(
     r"(?i)(highlights?|best moments|compilation|montage|extended clip|"
-    r"fight clip|knockout only|all knockouts|recap|preview|trailer)"
+    r"fight clip|knockout only|all knockouts|recap|preview|trailer|#ufchighlights)"
 )
 GOOD = re.compile(r"(?i)(full fight|free fight|complete fight|entire fight|полный бой)")
 
