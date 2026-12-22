@@ -1,6 +1,51 @@
 {
   "fights": [
     {
+      "id": "195",
+      "fighter1": "Cody Haddon",
+      "fighter2": "Chris Gutierrez",
+      "event": "UFC 335",
+      "year": 2026,
+      "sport": "mma",
+      "ending": "Submission (rear-naked choke), round 2",
+      "endingCategory": "submission",
+      "duration": "6:36",
+      "durationMinutes": 6.6,
+      "scheduledRounds": 3,
+      "watchUrl": "https://www.youtube.com/watch?v=ncb_yE49sk4",
+      "watchLabel": "Watch on YouTube"
+    },
+    {
+      "id": "194",
+      "fighter1": "Junior Tafa",
+      "fighter2": "Quentin Pasley",
+      "event": "UFC 335",
+      "year": 2026,
+      "sport": "mma",
+      "ending": "TKO (punches), round 1",
+      "endingCategory": "ko",
+      "duration": "3:54",
+      "durationMinutes": 3.9,
+      "scheduledRounds": 3,
+      "watchUrl": "https://www.youtube.com/watch?v=GqF-ofiQYZU",
+      "watchLabel": "Watch on YouTube"
+    },
+    {
+      "id": "193",
+      "fighter1": "Damian Pinas",
+      "fighter2": "Chris Ewert",
+      "event": "UFC 335",
+      "year": 2026,
+      "sport": "mma",
+      "ending": "TKO (punches), round 1",
+      "endingCategory": "ko",
+      "duration": "2:31",
+      "durationMinutes": 2.5,
+      "scheduledRounds": 3,
+      "watchUrl": "https://www.youtube.com/watch?v=QvWN0TQCiio",
+      "watchLabel": "Watch on YouTube"
+    },
+    {
       "id": "192",
       "fighter1": "Erislandy Lara",
       "fighter2": "Tim Tszyu",
