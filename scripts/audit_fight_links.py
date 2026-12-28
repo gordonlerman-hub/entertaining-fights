@@ -18,7 +18,7 @@ ROOT = Path(__file__).resolve().parent.parent
 FIGHTS_PATH = ROOT / "data" / "fights.json"
 CTX = ssl.create_default_context()
 USER_AGENT = "EntertainingFightsLinkAudit/1.0"
-REQUEST_DELAY_SEC = 0.35
+REQUEST_DELAY_SEC = 1.0
 
 BAD = re.compile(
     r"(?i)(ea sports|video game|gameplay|ufc \d+ game|ps[45]|xbox|nintendo|"
